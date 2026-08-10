@@ -604,3 +604,12 @@ section{padding-block:clamp(74px,10vh,124px)}   /* nieco więcej oddechu niż re
 .hero-dom > img.mt-hero-layer,.hero-studio > img.mt-hero-layer{z-index:-2}
 .hf-panel,.hf-inner,.hd-panel,.hk-panel,.ha-inner,.hs-inner,.hg-inner{position:relative;z-index:3}
 /* ====== koniec IMPULSEO-FIX-20260731 ====== */
+
+/* === OPINIE (gated): realne cytaty z reconu ===
+   Dodane 10.08.2026 - te 4 rodziny NIE miały tego bloku, przez co sekcja opinii
+   renderowala sie jako goly tekst z domyslnym wcieciem <blockquote> (zglosil K.). */
+.opinie-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:var(--space-6);margin-top:var(--space-8)}
+.op-card{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-3)}
+.op-star{color:var(--accent-d);letter-spacing:.1em;font-size:.95rem}
+.op-card blockquote{margin:0;color:var(--ink-soft);font-size:var(--text-base);line-height:1.6}
+.op-autor{font-family:var(--font-display);font-weight:700;color:var(--ink);font-size:.95rem}
